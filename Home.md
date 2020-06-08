@@ -1,0 +1,1 @@
+Datos Party 1 es un juego para la familia, donde pueden participar de 2 a 4 jugadores, el punto es recorrer un tablero de juego recolectando la mayor cantidad de monedas posibles para comprar estrellas, gana el jugador que tenga la mayor cantidad de Estrellas compradas y mayor cantidad de monedas (dándole prioridad a las estrellas). 
