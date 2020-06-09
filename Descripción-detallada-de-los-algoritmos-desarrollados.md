@@ -2,9 +2,17 @@
 -Cómo se mueven los jugadores
 -Cómo ocurren los eventos
 
-Al iniciar el programa se ejecuta la clase Partida, esta clase es la que controla la cantidad de jugadores y la cantidad de turnos que van a ser jugados, no permitiendo que sean menos de dos jugadores y tampoco menos de un turno, estos datos son editados con cuatro botones, dos para la cantidad de jugadores y dos para la cantidad de rondas, uno de los botones permite aumentar en uno y el otro disminuir en uno, igual en ambos casos. Cuando la decisión esta tomada acerca de cuantos van a jugar y cuanto tiempo esta clase llama a la clase tablero y la ejecuta en una nueva ventana, esto se hace al presionar el botón "Nueva Partida".
+Al iniciar el programa se ejecuta la clase Partida, le permite al usuario elegir la cantidad de jugadores y la cantidad de turnos que van a ser jugados, siempre y cuando sean menos de dos jugadores y tampoco menos de un turno. Cuando se eligió la cantidad de turnos y jugadores se procede a generar una ventana de tablero por medio de una instanciación de su clase y llamado del método start heredado de Aplication. (Javafx)
 
-A partir de aquí es donde empieza el juego, siendo la clase tablero la más importante de todas las clases, para empezar la clase tablero se encarga de cargar la imagen del tablero, la cantidad de rondas, la imagen de los jugadores y los botones para moverse y comprar estrella, una vez todo esto es creado también recibe la información de cada jugador de parte de la clase Jugador.
+A partir de aquí es donde empieza el juego, la clase tablero es la más extensa de todas, porque es un punto de conexión de la mayoría de las clases, a continuación se procederá a explicar su funcionamiento
+
+-Tablero
+
+Esta clase hereda el método Start de Aplication el cual le permite utilizar un hilo de javafx tanto para administración grafica como para distintos eventos.
+
+La clase tablero es extensa, no obstante su comportamiento es muy simple, en ella se instacian los caminos (fase princial, a,b,c y d), un manejador de eventos, las barajas, los jugadores.....
+
+
 
 - Camino
 
