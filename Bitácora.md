@@ -53,7 +53,7 @@ En la clase de casilla, se agregó un nuevo método que permite saber el índice
 
 
 
-**_NUEVAS CLASES PARA ESTRUCTURAS DE DATOS_** (15 de mayo)
+**_NUEVAS CLASES PARA ESTRUCTURAS DE DATOS(15 de mayo)_** 
 
 Debido a los requerimientos del proyecto, se tuvieron que agregar nuevas clases para la utilización de otras estructuras de datos, además de modificar las ya establecidas para que se adaptaran de la mejor manera con las nuevas. 
 Se agregaron las clases Casilla Simple, Casilla Doble, y lista doblemente enlazada con sus respectivos métodos. Aún no tienen métodos. Se agregaron para diferenciar entre las estructuras ya hechas.
