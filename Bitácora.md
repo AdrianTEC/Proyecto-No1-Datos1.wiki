@@ -1,7 +1,8 @@
 BASADA EN LOS COMMITS!!!!!!!!
 
 
-Creación del proyecto y primeras clases creadas (2 de mayo)
+**_Creación del proyecto y primeras clases creadas (2 de mayo)_**
+
 
 -Se creó el repositorio a utilizar para el proyecto. Se enviaron las invitaciones a los demás integrantes para que estos se pudiesen unir.
 
