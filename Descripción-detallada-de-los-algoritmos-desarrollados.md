@@ -34,14 +34,14 @@ Tablero se encarga de crear sus propios caminos y de otorgarle a cada casilla su
 
 
 -->Movimiento de personajes:
-> La función de moverse es un método intrínseco de los jugadores y la estrella, pero tablero contiene un método 
-> que lo facilita. Existen dos tipos de casillas (nodos de una lista) en donde un jugador puede estar; casillas dobles o 
-> simples, el método "moverPersonaje" recibe el personaje que tiene que mover según el turno, un número de dos dados > 
+ La función de moverse es un método intrínseco de los jugadores y la estrella, pero tablero contiene un método 
+  que lo facilita. Existen dos tipos de casillas (nodos de una lista) en donde un jugador puede estar; casillas dobles o 
+  simples, el método "moverPersonaje" recibe el personaje que tiene que mover según el turno, un número de dos dados > 
   lanzados anteriormente, un puntero ya que es una función recursiva(esto se explicará más adelante) y cuenta con un 
   booleano llamado "hasnotMovingYet" que sirve para saber para modificar *casillas dobles anexadas *, moverPersonaje 
   simplemente le pregunta al jugador en que tipo de casilla se encuentra, y de qué tipo es la siguiente casilla.
 
-> La función es recursiva, por el simple hecho estético de dar una animación de movimiento a la ficha del jugador, de otro 
+ La función es recursiva, por el simple hecho estético de dar una animación de movimiento a la ficha del jugador, de otro 
   modo, hecho con iteración el movimiento ocurre tan rápido que es imposible de ver. Otra función de este método es que 
   actualiza el tipo de casilla en la que está el jugador para que esté disponible la baraja correspondiente, la cual es un 
   botón que activa el método "takeACard" de la clase eventManager, de la que se hablara más adelante. Este botón se 
@@ -50,7 +50,7 @@ Tablero se encarga de crear sus propios caminos y de otorgarle a cada casilla su
   casilla se encuentra puede diferenciar entre a cual baraja realizarle la petición, despues de esto agrega la carta y la 
   descripción a la pantalla.
 
-> Como anteriormente se explicó para la formación de caminos y otros se utilizaron  para la formación de de los caminos, 
+ Como anteriormente se explicó para la formación de caminos y otros se utilizaron  para la formación de de los caminos, 
   dado la demanda de distintas fases anexadas al camino principal es necesario una forma de poner moverse entre fases, por 
   lo que optó por insertar casillas dobles en puntos específicos del camino (casillas dobles anexadas) con el objetivo de 
   utilizar su nodo anterior como punto de conección con las otras fases. A continuación un ejemplo.
