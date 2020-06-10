@@ -1,14 +1,12 @@
-BASADA EN LOS COMMITS!!!!!!!!
 
-
-**_Creación del proyecto y primeras clases creadas (2 de mayo)_**
+**_CREACIÓN DEL PROYECTO Y PRIMERAS CLASE (2-7 de mayo)_**
 
 
 -Se creó el repositorio a utilizar para el proyecto. Se enviaron las invitaciones a los demás integrantes para que estos se pudiesen unir.
 
 -Se crearon las primeras clases del proyecto. Estas consisten en :
 
-Lista circular: Clase que permite la creación de una lista circular. Se tuvo que implementar en el proyecto ya que las especificaciones de este no permitían la utilización de librerías externas para usar listas o cualquier otra estructura de datos. Tiene de atributos primero y último. De método tiene agreggar nodos (o casillas) a las lista.
+Lista circular: Clase que permite la creación de una lista circular. Se tuvo que implementar en el proyecto ya que las especificaciones de este no permitían la utilización de librerías externas para usar listas o cualquier otra estructura de datos. Tiene de atributos primero y último. De método tiene agregar nodos (o casillas) a las lista.
 
 
 Casilla:Es la clase que definen a los nodos de la lita a utilizar. Se le crearon los atributos de posición, tipo y siguiente.
@@ -27,7 +25,21 @@ Tablero: Aquí es donde se desarrollará las partes principales del juego, ya qu
 
 
 
-Para las imagenes e interfaz del juego, se decidió seguir con un estilo definido como "Pixel Art", que como el nombre menciona, se enfoca en pixelear lo que se va a utilizar. Esto facilita la creación de imágenes para la utilización del juego, ya que es una forma de arte relativamente sencillas que permite la creación rápida y sencilla de ideas propias para utilizar en el proyecto.
+Para las imágenes e interfaz del juego, se decidió seguir con un estilo definido como "Pixel Art", que como el nombre menciona, se enfoca en pixelear lo que se va a utilizar. Esto facilita la creación de imágenes para la utilización del juego, ya que es una forma de arte relativamente sencilla que permite la creación rápida y sencilla de ideas propias para utilizar en el proyecto.
 
+
+
+
+
+
+**_COMMITS DE PRUEBA Y CONFIGURACIÓN DE GIT/GITHUB (13 de mayo)_**
+
+-Se realizó una reunión para organizar y poner en funcionamiento de manera eficiente la conexión entre el repositorio local de git y github. Hubieron varios errores que no permitieron utilizar esta función de manera correcta, pero después de un par de horas todos los miembros fueron capaces de hacer commits, subir o descargar datos desde github a su repositorio local. Desde aquí se dictaron una serie de lineamientos para mantener el orden a la hora de subir código al repositorio y evitar así cualquier complicación a la hora de unir diferentes versiones.
+
+
+
+
+
+**_Correcciones en Tablero y Partida/ Turnos y jugadores  (14 - 15 de mayo)_**
 
 
