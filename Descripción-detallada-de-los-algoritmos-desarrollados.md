@@ -6,16 +6,43 @@ Al iniciar el programa se ejecuta la clase Partida, le permite al usuario elegir
 
 A partir de aquí es donde empieza el juego, la clase tablero es la más extensa de todas, porque es un punto de conexión de la mayoría de las clases, a continuación se procederá a explicar su funcionamiento
 
--Tablero
+***
+
+`Tablero`
+
+***
 
 Esta clase hereda el método Start de Aplication el cual le permite utilizar un hilo de javafx tanto para administración grafica como para distintos eventos.
 
 La clase tablero es extensa, no obstante su comportamiento es muy simple, en ella se instacian los caminos (fase princial, a, b ,c y d), un manejador de eventos, las barajas, los jugadores y las diferentes instancias que ayudan a controlar el orden de la partida (numero de jugadores, cantidad de turnos, etc).
 
-Tablero se encarga de otorgarle a cada casilla el tipo que es (azul, verde, roja o dorada), además cuenta con otros métodos como moverPersonaje, moverEstrella, generarEstrella, 
-Esta ultima funciona para crear una estrella cuando inicia la segunda ronda 
+
+Tablero es la clase principal del juego ya que sirve de punto de encuentro de todos los demás algoritmos del juego.
+Tablero se encarga de crear sus propios caminos y de otorgarle a cada casilla su color (azul, verde, roja o dorada), además cuenta con otros métodos como moverPersonaje, moverEstrella, generarEstrella que se detallarán más adeltante.
++El motor gráfico utilizado fue javaFx, entonces las funciones visuales son atribuidas a él.
+
+-->Armado de tablero:
+  Tal como la vida real, para armar el tablero, se establece un mapa, de coordenadas que corresponden a los caminos,
+  se sacan las fichas que corresponden a los jugadores, y las cartas del juego.
+  
+  Como se mencionó anteriormente Tablero funciona como un conector de las demás clases y es la clase principal ya que en 
+  ella se instancian los objetos que participarán en el juego, esto se realiza en el método de Start, que es extendido de  
+  Application.
+
+  Anteriormente se explicó cómo se formaron las casillas dobles y simples, la existencia de distintas fases anexadas al camino principal demandaba de una forma de poner moverse a ellas, por lo que en vez de utilizar más código de casillas (que aumentaría exponencialmente la cantidad código por el nivel de casteos) se optó por insertar casillas dobles en puntos específicos del camino principal, esto con el fin de ligar el nodo anterior de la casilla doble al principio de la nueva lista.
+
+
+
+-->Movimiento de personajes:
+> La función de moverse es un método intrínseco de los jugadores y la estrella, pero tablero contiene un método 
+> que lo facilita. Existen dos tipos de casillas (nodos de una lista) en donde un jugador puede estar; casillas dobles o 
+> simples, el método "moverPersonaje" recibe el personaje que tiene que mover según el turno, un número de dos dados > > lanzados anteriormente, un puntero ya que es una funcion recursiva(esto se explicará más adelante) y cuenta con un booleano llamado "hasnotMovingYet" que sirve para saber para modificar *casillas dobles anexadas *, moverPersonaje simplemente le pregunta al jugador en que tipo de casilla se encuentra, y de qué tipo es la siguiente casilla.
+
+> La función es recursiva, por el simple hecho estético de dar una animación de movimiento a la ficha del jugador, de otro modo, hecho con iteración el movimiento ocurre tan rápido que es imposible de ver.
+
+
 Luego moverEstrella se encarga de simplemente mover la estrella ya existente a una casilla nueva una vez un jugador haya comprado la estrella y esta se le añada al inventario, 
-Por ultimo el método de moverPersonaje recibe el personaje que tiene que mover, un numero del dado lanzado, cuenta con un puntero ya que es una funcion recursiva y cuenta con un booleano llamado "hasnotMovingYet" que sirve para saber si cambiar las casillas dobles, moverPersonaje simplemente le pregunta al jugador en que tipo de casilla se encuentra para moverlo a la siguiente.
+Por ultimo el método de moverPersonaje 
 Continuando con el código se encuentra el metodo start, donde al iniciar se instancian las barajas y nos ayudaran más adelante con el proceso de obtener una carta, también se instancian los dos dados.
 Se continua con la formación de los caminos
 Ya continuando se encuentra la imagen que se utiliza de tablero, se encuentra un label ronda que se va a encargar de mostrarle a los usuarios en que punto de la partida se encuentran (cuantas rondas se han jugado y cuantas faltan)
