@@ -39,7 +39,7 @@ Tablero se encarga de crear sus propios caminos y de otorgarle a cada casilla su
 > simples, el método "moverPersonaje" recibe el personaje que tiene que mover según el turno, un número de dos dados > > lanzados anteriormente, un puntero ya que es una funcion recursiva(esto se explicará más adelante) y cuenta con un booleano llamado "hasnotMovingYet" que sirve para saber para modificar *casillas dobles anexadas *, moverPersonaje simplemente le pregunta al jugador en que tipo de casilla se encuentra, y de qué tipo es la siguiente casilla.
 
 > La función es recursiva, por el simple hecho estético de dar una animación de movimiento a la ficha del jugador, de otro modo, hecho con iteración el movimiento ocurre tan rápido que es imposible de ver.
-
+![](https://github.com/AdrianTEC/Proyecto-No1-Datos1/blob/master/Diag.jpeg)
 
 Luego moverEstrella se encarga de simplemente mover la estrella ya existente a una casilla nueva una vez un jugador haya comprado la estrella y esta se le añada al inventario, 
 Por ultimo el método de moverPersonaje 
