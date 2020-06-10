@@ -36,24 +36,37 @@ Tablero se encarga de crear sus propios caminos y de otorgarle a cada casilla su
 -->Movimiento de personajes:
 > La función de moverse es un método intrínseco de los jugadores y la estrella, pero tablero contiene un método 
 > que lo facilita. Existen dos tipos de casillas (nodos de una lista) en donde un jugador puede estar; casillas dobles o 
-> simples, el método "moverPersonaje" recibe el personaje que tiene que mover según el turno, un número de dos dados > > lanzados anteriormente, un puntero ya que es una funcion recursiva(esto se explicará más adelante) y cuenta con un booleano llamado "hasnotMovingYet" que sirve para saber para modificar *casillas dobles anexadas *, moverPersonaje simplemente le pregunta al jugador en que tipo de casilla se encuentra, y de qué tipo es la siguiente casilla.
+> simples, el método "moverPersonaje" recibe el personaje que tiene que mover según el turno, un número de dos dados > 
+  lanzados anteriormente, un puntero ya que es una función recursiva(esto se explicará más adelante) y cuenta con un 
+  booleano llamado "hasnotMovingYet" que sirve para saber para modificar *casillas dobles anexadas *, moverPersonaje 
+  simplemente le pregunta al jugador en que tipo de casilla se encuentra, y de qué tipo es la siguiente casilla.
 
-> La función es recursiva, por el simple hecho estético de dar una animación de movimiento a la ficha del jugador, de otro modo, hecho con iteración el movimiento ocurre tan rápido que es imposible de ver.
+> La función es recursiva, por el simple hecho estético de dar una animación de movimiento a la ficha del jugador, de otro 
+  modo, hecho con iteración el movimiento ocurre tan rápido que es imposible de ver. Otra función de este método es que 
+  actualiza el tipo de casilla en la que está el jugador para que esté disponible la baraja correspondiente, la cual es un 
+  botón que activa el método "takeACard" de la clase eventManager, de la que se hablara más adelante. Este botón se 
+  muestra como una baraja que cambia color según la casilla en la que se encuentre el jugado, este botón se encarga de 
+  crear la carta llamándola a través de las instancias de baraja que habían inicialmente y gracias a saber en que tipo de 
+  casilla se encuentra puede diferenciar entre a cual baraja realizarle la petición, despues de esto agrega la carta y la 
+  descripción a la pantalla.
+
+> Como anteriormente se explicó para la formación de caminos y otros se utilizaron  para la formación de de los caminos, 
+  dado la demanda de distintas fases anexadas al camino principal es necesario una forma de poner moverse entre fases, por 
+  lo que optó por insertar casillas dobles en puntos específicos del camino (casillas dobles anexadas) con el objetivo de 
+  utilizar su nodo anterior como punto de conección con las otras fases. A continuación un ejemplo.
+
+
+***
+
+
 ![](https://github.com/AdrianTEC/Proyecto-No1-Datos1/blob/master/Diag.jpeg)
 
-Luego moverEstrella se encarga de simplemente mover la estrella ya existente a una casilla nueva una vez un jugador haya comprado la estrella y esta se le añada al inventario, 
-Por ultimo el método de moverPersonaje 
-Continuando con el código se encuentra el metodo start, donde al iniciar se instancian las barajas y nos ayudaran más adelante con el proceso de obtener una carta, también se instancian los dos dados.
-Se continua con la formación de los caminos
-Ya continuando se encuentra la imagen que se utiliza de tablero, se encuentra un label ronda que se va a encargar de mostrarle a los usuarios en que punto de la partida se encuentran (cuantas rondas se han jugado y cuantas faltan)
-Posteriormente, se encuentra la creación de los jugadores, en este lugar se le asignan imágenes a cada jugador y se les ubica en la casilla donde el juego va a empezar. Finalmente, se obtienen las estadísticas de cada uno.
-A continuación, se encuentra en la penúltima parte de la clase la sección donde están los botones compra, move, event y cogerCartaV.
-Compra es el botón encargado de permitirle al jugador realizar la compra de la estrella cuando esta esté en el mapa y el jugador este en la casilla en la que se encuentra, presionando este botón se realiza la compra, se cambia la ubicación de la estrella y actualiza las estadísticas del jugador.
-Move es el botón que se encarga de lanzar los dados y finalmente terminar desencadenando en el movimiento del jugador por el tablero.
-Event es un botón que activa el método "takeACard" de la clase eventManager, de la que se hablara más adelante.
-cogerCartaV el el botón que se encarga de activar la función de cada casilla, este botón se muestra como una baraja que cambia color según la casilla en la que se encuentre el jugador (gracias al método moverPersonaje) se encarga de crear la carta llamándola a través de las instancias de baraja que habían inicialmente y gracias a saber en que tipo de casilla se encuentra puede diferenciar entre a cual baraja realizarle la petición, despues de esto agrega la carta y la descripción a la pantalla.
-También existe un MouseEvent para poder eliminar la carta realizando clic sobre ella.
-Finalizando la clase tablero se encuentra el lugar donde se añaden todas las imágenes de cada una de las cosas que se agregaron a la ventana, iniciando por los jugadores y siguiendo con la adición de los labels donde se encuentran las estadísticas de cada jugador.
 
-Y para finalizar se encuentra los datos de la ventana de Tablero y se inicia el juego.
+***
+
+
+-->Otros
+Tablero posee otros métodos secundarios como generar estrella , mover estrella o lanzar dado
+Luego moverEstrella se encarga de simplemente mover la estrella ya existente a una casilla nueva una vez un jugador haya comprado la estrella y esta se le añada al inventario, 
+
  
