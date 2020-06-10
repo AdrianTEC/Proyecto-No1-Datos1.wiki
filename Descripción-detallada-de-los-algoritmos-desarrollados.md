@@ -23,10 +23,10 @@ Posteriormente, se encuentra la creación de los jugadores, en este lugar se le 
 A continuación, se encuentra en la penúltima parte de la clase la sección donde están los botones compra, move, event y cogerCartaV.
 Compra es el botón encargado de permitirle al jugador realizar la compra de la estrella cuando esta esté en el mapa y el jugador este en la casilla en la que se encuentra, presionando este botón se realiza la compra, se cambia la ubicación de la estrella y actualiza las estadísticas del jugador.
 Move es el botón que se encarga de lanzar los dados y finalmente terminar desencadenando en el movimiento del jugador por el tablero.
-Event es un boton que activa el metodo "takeACard" de la clase eventManager, de la que se hablara más adelante.
-cogerCartaV el el boton que se encarga de activar la funcion de cada casilla, este boton se muestra como una baraja que cambia color segun la casilla en la que se encuentre el jugador (gracias al metodo moverPersonaje) se encarga de crear la carta llamandola a travez de las instacias de baraja que habian inicialmente y gracias a saber en que tipo de casilla se encuentra puede diferenciar entre a cual baraja realizarle la peticion, despues de esto agrega la carta y la descripcion a la pantalla.
-Tambien existe un MouseEvent para poder eliminar la carta realizando clic sobre ella.
-Finalizando la clase tablero se encuentra el lugar donde se añaden todas las imagenes de cada una de las cosas que se agregaron a la ventana, iniciando por los jugadores y siguiendo con la adicion de los labels donde se encuentran las estadísticas de cada jugador.
+Event es un botón que activa el método "takeACard" de la clase eventManager, de la que se hablara más adelante.
+cogerCartaV el el botón que se encarga de activar la función de cada casilla, este botón se muestra como una baraja que cambia color según la casilla en la que se encuentre el jugador (gracias al método moverPersonaje) se encarga de crear la carta llamándola a través de las instancias de baraja que habían inicialmente y gracias a saber en que tipo de casilla se encuentra puede diferenciar entre a cual baraja realizarle la petición, despues de esto agrega la carta y la descripción a la pantalla.
+También existe un MouseEvent para poder eliminar la carta realizando clic sobre ella.
+Finalizando la clase tablero se encuentra el lugar donde se añaden todas las imágenes de cada una de las cosas que se agregaron a la ventana, iniciando por los jugadores y siguiendo con la adición de los labels donde se encuentran las estadísticas de cada jugador.
 
 Y para finalizar se encuentra los datos de la ventana de Tablero y se inicia el juego.
  
