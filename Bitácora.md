@@ -65,9 +65,35 @@ Se añadió una nueva clase para crear el dado a utilizar en el juego. Se genera
 
 _**ARREGLO A CLASE DADOS Y NUEVOS DETALLES DE INTERFAZ (17-22 mayo)**_
 
-Se agregaron nuevas funciones para poder unir la cantidad que dé el dado con el movimiento del jugador. Función que enseña la cara del dado correspondiente con el número que haya salido.
+Se agregaron nuevas funciones para poder unir la cantidad que dé el dado con el movimiento del jugador. Ahora, segúnl la cantidad que haya dado el dado, será la cantidad de casillas que se moverá el jugador. Función que enseña la cara del dado correspondiente con el número que haya salido.
 Se añadieron labels nuevo en la interfaz para saber la cantidad de rondas que hay en el juego, en cual se está y el turno actual del jugador. Se modificó la función de turnos ya que no funcionaba bien, ahora va de la manera en la que se esperaba. Los jugadores ya no se pueden mover después de que se acabaron las rondas.
 
 
 
+**_CAMBIOS Y NUEVAS FUNCIONALIDADES (27-31 de mayo)_**
 
+Se le agregó un sonido a los botones que se activa cuando estos se presionan.
+Se cambio la forma en la que se encapsulaban los atributos y se agregaron nuevos métodos a las clases para poder obtener y cambiar esos atributos.
+Nueva función en lista que permite aplicar las propiedades para poder identificar el tipo de casilla. Sirve, especialmente, para cuando un jugador cae en una casilla se identifique que tipo es y que hacer dependiendo del tipo.
+
+
+
+**_FASES, CAMBIOS EN CASILLAS Y NUEVAS CLASES (31 de mayo - 2 de junio)_**
+
+Modificaciones en la función de movimiento de jugador para que identifique y cambie de manera correcta las casillas en las que se mueve.
+Se agregaron las fases extras que va a tener el camino en el tablero. Estas son listas más pequeñas que conectan con el camino principal.
+Debido a las propiedades de las casillas es posible que el jugador se pueda pasar del camino principal a otra fase.
+Se creó una clase Pila que permite hacer una pila la cual será necesario para manejar los elementos más adelante.
+Dos nuevas clases fueron añadidas, Carta y Baraja, que se necesitaran más adelante para identificar el evento que aparecerá cuando el jugador caiga en una casilla de eventos.
+
+
+
+**_ESTRELLAS Y PRIMER MINIJUEGO  (3 de junio)_**
+
+Se agregó una nueva clase Estrella, la cuál permitirá la creación de estrellas. Estas se generarán en el tablero de manera aleatoria después de la segunda ronda. Los jugadores que pases por su posición podrán comprarla si tiene la cantidad suficiente de monedas. Todavía el jugador no tiene la opción de comprarla, se comprará de manera automática.
+Se empezó el primer minijuego, StopMisil. Para esto se añadieron 3 clases, EventManager, Misil y StopMisil. Event Manager es el que maneja a los eventos y genera a los que no son videojuegos. Misil la clase que genera a ese objeto para poder ser utilizado en el minijuego. StopMisil es donde se construirá todo el minijuego.
+Se creó toda la interfaz, se añadieron las imágenes y se terminó de probar. El miniuego es completamente funcional.
+
+
+
+**_CAMBIOS EN ESTRELLA Y CARTA/ SEGUNDO MINIJUEGO (4-5 de junio)_**
