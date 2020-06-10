@@ -43,3 +43,18 @@ Para las imágenes e interfaz del juego, se decidió seguir con un estilo defini
 **_Correcciones en Tablero y Partida/ Turnos y jugadores  (14 - 15 de mayo)_**
 
 
+Se arregló la función que permitía saber cual era el turno del jugador. Esta permitía hacer el cambio entre los jugadores, ya que dependiendo del turno, ese va a ser el jugador que va a realizar la acción.Además, se agregaron las imágenes de todos los jugadores, la cuales se mostrarán en el tablero dependiendo de la cantidad de jugadores que se hayan seleccionado en la primera pantalla.
+Se añadió la función que dependiendo la cantidad de jugadores se haya seleccionado al principio, va a colocar los jugadores con sus respectivas imágenes en el tablero.
+Se necesitaron varios commits para solucionar problemas que hubieron con los turnos de los jugadores, como con la selección de estos durante la pantalla principal (Partida) y sus cambios de turno en el Tablero.
+Además, luego de estos arreglos se quitaron ciertas funciones o atributos que no aportaban nada al código en el momento y que no se tenía claro si se iba a usar del todo durante el proyecto.
+
+En la clase de casilla, se agregó un nuevo método que permite saber el índice de la casilla seleccionada.
+
+
+
+
+**_NUEVAS CLASES PARA ESTRUCTURAS DE DATOS_** (15 de mayo)
+
+Debido a los requerimientos del proyecto, se tuvieron que agregar nuevas clases para la utilización de otras estructuras de datos, además de modificar las ya establecidas para que se adaptaran de la mejor manera con las nuevas. 
+Se agregaron las clases Casilla Simple, Casilla Doble, y lista doblemente enlazada con sus respectivos métodos. Aún no tienen métodos. Se agregaron para diferenciar entre las estructuras ya hechas.
+La clase Casilla se agregó para tener la lista normal y para no utilizar la ya disponible (lista circular) cuando no se necesitaba. Por lo que, se tuvo que modificar la clase Lista Circular para que esta heredará de Lista y así simplificar su código.
