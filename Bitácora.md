@@ -113,3 +113,24 @@ Se añadió una funcionalidad a las cartas, que permite eliminarlas al darles cl
 Se añadieron nuevos métodos a la clase EventManager, los cuales consisten en teletransportar al jugador a una ubicación aleatoria del mapa y cambiar las posiciones de dos jugadores. Estos van a ser eventos que se van a activar dependiendo de la casilla y su posición en la pila.
 Se añadió el tercer minijuego completo, CowBoys. Consiste de las clases CowBoys y Vaquero. Consiste en que los dos jugadores can a tener una tecla, y una vez se den la señal el que la presione de primero ganará la partida. El juego es completamente funcional.
 También se hicieron otras correcciones importes a los demás minijuegos para poderlos adaptar de la mejor manera al tablero.
+
+**_NUEVOS MINIJUEGOS Y OPTIMIZACIÓN DE CLASES (7 de junio)_**
+
+Se optimizaron gran cantidad de clases, tanto en la eficiencia como en la funcionalidad. Muchas funciones fueron actualizadas o cambiadas para una mejor adaptación al juego. Además,, se eliminaron todos los elementos que no eran necesarios ni importantes en el código. Las conexiones entre funciones y clases también fueron mejoradas para empezar a unir todo el juego y trabajara la mayoría en una sola llamada.
+Se modificaron las cartas, las cuales ahora aparecerán de diferentes colores y se muestran en el tablero de manera correcta.
+Se añadió el juego buscaminas, el cual añade las clases MineSweeper y Mina. Consiste en una serie de minas marinas, unas activas y otras desactivadas. El jugador deberá quitar la mayor cantidad de minas en el tiempo establecido. Después de varios cambios el juego se volvió completamente funcional.
+Se añadió el juego Carta más Alta, la cual consiste en una baraja de cartas, de la cual los jugadores deberán seleccionar una, el que tenga la mayor ganará. Se añadieron las clases HighestCard y Carta.
+
+
+
+**_EVENTOS Y OPTIMIZACIÓN (8 de junio)_**
+
+Se añadieron los demás métodos de eventos que hacían falta, como regalar monedas, obtener o robar estrellas, entre otros.
+Se continuó con la optimización de las clases, especialmente en Tablero donde se acomodaron clases y se hicieron cambios para poder verla de una manera más ordenado. Además, de cambios hechos para poder utilizar los eventos de manera óptima en el tablero. 
+
+
+
+**_DOCUMENTACIÓN Y ÚLTIMOS DETALLES (9-11 de junio)_**
+
+Se empezó con la estructuración definitiva de la documentación. Se completo en lo que ya se había estado trabajando, se añadió la versión completa de la bitácora, problema del proyecta, explicación de la implementación de la estructura de datos entre otras cosas. Se ha trabajo tanto en Jira para terminar de organizar el proyecto como en Lucid Chart para hacer el diagrama de clases solicitado.
+Se ha seguido con los últimos detalles importes del proyecto, los cuales consisten especialmente en hacer que todo trabaje en un solo conjunto. Se agregaron los eventos a la pila, lo cual permite llamarlos una cantidad limitada de veces. Se conectaron estos con el event manager que permite generarlos en el tablero, además de poder iniciar los minijuegos cuando así lo requiera el juego principal.
