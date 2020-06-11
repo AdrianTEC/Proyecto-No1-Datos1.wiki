@@ -8,11 +8,22 @@ Para empezar, se define faseA como un camino, dándole una matriz con las coorde
 - Lista Doblemente Enlazada
 
 
+***
+
 - Lista Circular
-El uso de la lista circular se hace cuando se crea el camino, esto es dado el hecho que los jugadores necesitan poder avanzar por el camino sin detenerse, dado el juego es un tablero no se va a crear un camino sino que se va a avanzar dando vueltas por el mismo.
-Para la crear la lista circular se le otorga la matriz donde están las coordenadas de cada casilla del tablero, utilizando cada posición para crear un nuevo nodo y este añadirlo a la lista.
-La creación de la lista circular (para el camino) funciona de la siguiente forma:
-1. Para empezar la matriz se pasaría a la clase camino para convertirla en nodos (segun el tipo de casilla: simple o doble) y finalmente esta se la envía a la clase lista circular para añadirla a la lista.
+
+¿Porqué la implementamos?
+El uso de la lista circular se hace cuando se crea el camino principal, tiene esta forma por el hecho que los jugadores necesitan poder avanzar por el camino sin detenerse, dado el juego es un tablero no se va a crear un camino sino que se va a avanzar dando vueltas por el mismo.
+¿Que es una lista circular?
+Falta describir qué es una lista Circular
+
+¿Como la implementamos?
+
+La creación de la lista circular se lleva a cabo de la siguiente forma:
+
+1. Para empezar (Se crea una instancia de Camino)y se le inserta una matriz de posiciones en forma de array , se invoca al método de camino de conversión de matriz a lista para convertir las posiciones en nodos (según el tipo de casilla: simple o doble).
+
+
 2. La lista circular al principio es una lista vacía, así que lo que se hace es añadir el primer nodo a la lista, siendo este el primero y el ultimo al mismo tiempo, teniendo un doble indicador de posición (index de primero = 0, index de ultimo = 1). Finalmente, el siguiente del ultimo seria el primero, otorgándole así la característica principal de las listas circulares.
 3. Una vez la primer posición no es vacía nada más se deben seguir añadiendo los siguientes nodos, para conseguir esto se debe hacer que el siguiente de ultimo sea el nuevo nodo, entonces se hace que el nuevo nodo señale al primer nodo de la lista y finalmente se le asigna el valor de ultimo al nodo más reciente añadido.
 4. Esto se aplicaría hasta que la matriz otorgada sea convertida en una lista circular y finalmente sea utilizada como el camino principal de nuestro tablero.     
