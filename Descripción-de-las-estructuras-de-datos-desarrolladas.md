@@ -17,12 +17,14 @@ Para empezar, se crea una instancia de camino, dándole una matriz con las coord
 
 ***
 
-- Lista Doblemente Enlazada
+## - Lista Doblemente Enlazada
 
 
 ***
 
-- Lista Circular
+## - Lista Circular
+
+***
 
 ¿Porqué la implementamos?
 El uso de la lista circular se hace cuando se crea el camino principal, tiene esta forma por el hecho que los jugadores necesitan poder avanzar por el camino sin detenerse, dado el juego es un tablero no se va a crear un camino sino que se va a avanzar dando vueltas por el mismo.
@@ -42,4 +44,4 @@ La creación de la lista circular se lleva a cabo de la siguiente forma:
 
 ***
 
-Lista Circular Doblemente enlazada
+## Lista Circular Doblemente enlazada
