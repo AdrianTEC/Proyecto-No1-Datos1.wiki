@@ -5,14 +5,14 @@
 
 ***
 
-##¿Porqué la implementamos?
+## ¿Porqué la implementamos?
 Se usa una lista enlazada para hacer la fase A, un camino de una sola dirección que es un desvío del camino original.
 
-##¿Qué es una lista enlazada?
+## ¿Qué es una lista enlazada?
 
 -Falta explicar qué es una lista enlazada
 
-##¿Cómo la implementamos?
+## ¿Cómo la implementamos?
 
 Para empezar, se crea una instancia de camino, dándole una matriz con las coordenadas de cada casilla y consecuente se crea una lista enlazada usando el método de camino (convertir la matriz en diferentes nodos y enviándolos a lista lineal para que los añada a la lista enlazada).
 1. Se empieza añadiendo el primer nodo a la lista, esto se haría haciendo que el ultimo de la lista sea el nuevo nodo, luego se le añade un index (indicador de cual casilla es) y finalmente se le añade la propiedad que la primer posición de la lista enlazada va a ser la ultima (ya que en este momento es la única que hay)
@@ -30,15 +30,15 @@ Para empezar, se crea una instancia de camino, dándole una matriz con las coord
 
 ***
 
-##¿Porqué la implementamos?
+## ¿Porqué la implementamos?
 
 El uso de la lista circular se hace cuando se crea el camino principal, tiene esta forma por el hecho que los jugadores necesitan poder avanzar por el camino sin detenerse, dado el juego es un tablero no se va a crear un camino sino que se va a avanzar dando vueltas por el mismo.
 
-##¿Que es una lista circular?
+## ¿Que es una lista circular?
 
 Falta describir qué es una lista Circular
 
-##¿Como la implementamos?
+## ¿Como la implementamos?
 
 La creación de la lista circular se lleva a cabo de la siguiente forma:
 
