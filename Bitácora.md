@@ -92,8 +92,24 @@ Dos nuevas clases fueron añadidas, Carta y Baraja, que se necesitaran más adel
 
 Se agregó una nueva clase Estrella, la cuál permitirá la creación de estrellas. Estas se generarán en el tablero de manera aleatoria después de la segunda ronda. Los jugadores que pases por su posición podrán comprarla si tiene la cantidad suficiente de monedas. Todavía el jugador no tiene la opción de comprarla, se comprará de manera automática.
 Se empezó el primer minijuego, StopMisil. Para esto se añadieron 3 clases, EventManager, Misil y StopMisil. Event Manager es el que maneja a los eventos y genera a los que no son videojuegos. Misil la clase que genera a ese objeto para poder ser utilizado en el minijuego. StopMisil es donde se construirá todo el minijuego.
-Se creó toda la interfaz, se añadieron las imágenes y se terminó de probar. El miniuego es completamente funcional.
+Se creó toda la interfaz, se añadieron las imágenes y se terminó de probar. El minijuego es completamente funcional.
 
 
 
 **_CAMBIOS EN ESTRELLA Y CARTA/ SEGUNDO MINIJUEGO (4-5 de junio)_**
+
+Se realizaron cambios en la clase Carta, que permiten que ahora al caer un jugador en una casilla se enseña la carta correspondiente al tipo de casilla. Además, se hicieron otro tipo de cambios que mejoraron la eficiencia del código y dejarlo en la menor cantidad posible.
+También se hicieron cambios en la clase Estrella, ya que ahora esta se genera de manera correcta en el tablero, ya que antes daba problemas en unos casos en específico. Se añadió un botón en el tablero para que el jugador tenga la opción de comprar la estrella.
+Se terminó por completo el segundo minijuego.
+Para el segundo minijuego se  añadieron 2 clases, BarraTiempo y EscribirPalabra. La primera permite crear una barra verde que se mostrará en la interfaz, la cual se irá disminuyendo conforme pasa el tiempo. No es exclusiva para este minijuego.
+Escribir Palabra es la clase del nuevo minijuego, el cual es funcional y casi completamente terminado.Consiste en escribir una palabra ya dada(desordenada) en un tiempo límite.
+Además, en el Tablero se añadió unos labels en forma de tabla que permiten saber en tiempo real las estrellas y monedas de cada jugador.
+
+
+**_CAMBIOS EN CARTAS/ NUEVOS EVENTOS/ TERCER MINIJUEGO (6 de junio)_**
+
+Se solucionaron carios problemas que habían con la clase cartas y la generación de estas en el tablero, ya que no se estaban enseñando de la manera correcta. Cambios en el código para hacer más corto y eficiente. Se añadió un botón de prueba para desplegar las cartas y ver si se genera la correcta en la casilla indicada.
+Se añadió una funcionalidad a las cartas, que permite eliminarlas al darles click.
+Se añadieron nuevos métodos a la clase EventManager, los cuales consisten en teletransportar al jugador a una ubicación aleatoria del mapa y cambiar las posiciones de dos jugadores. Estos van a ser eventos que se van a activar dependiendo de la casilla y su posición en la pila.
+Se añadió el tercer minijuego completo, CowBoys. Consiste de las clases CowBoys y Vaquero. Consiste en que los dos jugadores can a tener una tecla, y una vez se den la señal el que la presione de primero ganará la partida. El juego es completamente funcional.
+También se hicieron otras correcciones importes a los demás minijuegos para poderlos adaptar de la mejor manera al tablero.
