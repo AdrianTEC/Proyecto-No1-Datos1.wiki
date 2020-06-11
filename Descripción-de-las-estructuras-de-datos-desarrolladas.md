@@ -18,4 +18,3 @@ La creación de la lista circular (para el camino) funciona de la siguiente form
 4. Esto se aplicaría hasta que la matriz otorgada sea convertida en una lista circular y finalmente sea utilizada como el camino principal de nuestro tablero.     
 
 Lista Circular Doblemente enlazada
-1. No se aplica este tipo de lista en nuestro algoritmo.
