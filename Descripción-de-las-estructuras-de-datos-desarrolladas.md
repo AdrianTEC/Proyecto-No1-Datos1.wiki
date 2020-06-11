@@ -1,3 +1,10 @@
+### Tipos de casilla
+1. Primero hay que aclarar cuales son los datos que se almacenan en cada uno de los nodos que conforman las listas.
+2. Los datos son casillas que se encuentran en el tablero, las casillas se dividen en matrices de posiciones según la ubicación de cada una en el tablero y además cada casilla también cuentan con una división según el tipo que sean (roja, verde, azul o dorada). Las matrices se dividen según el tipo de camino o fase con la que se va a trabajar (Ej. las casillas del camino principal se encuentran en su propia matriz)
+3. Las casillas del tablero se dividen en dos tipos: simples y dobles. La razón por la que se dividen de esta forma es para poder crear listas enlazadas o doblemente enlazadas, esto se hace mediante una indicación que se da donde se especifica que tipo de casillas son con las que estamos trabajando.
+4. Las casillas simples son las que únicamente tienen un puntero viendo hacia el nodo que sigue, cuando se indica que una matriz de posiciones es simple el código crea una lista enlazada con los datos otorgados.
+5. Las casillas dobles hacen referencia a los nodos que tienen dos punteros (puntero hacia la siguiente, puntero hacia la anterior), al indicarle al código que la matriz de posiciones otorgada es doble se inicia la creación de una lista doblemente enlazada.
+6. Esta misma analogía se aplica si se van a crear listas circulares o listas circulares doblemente enlazadas.
 
 ***
 
@@ -23,8 +30,12 @@ Para empezar, se crea una instancia de camino, dándole una matriz con las coord
 
 ### - Lista Doblemente Enlazada
 
-
 ***
+## ¿Porqué la implementamos?
+Se usa una lista enlazada para hacer la fase A, un camino de una sola dirección que es un desvío del camino original.
+
+Esta lista se usa para la creación del camino de la face C, dado que este es un camino que cuenta con la característica de que se puede ingresar por cualquiera de sus dos direcciones y se puede avanzar en ambas direcciones (dependiendo de por cual entrada se ingrese). Para poder realizar esto se necesita que los nodos tengan conexión tanto con el siguiente nodo como con el anterior, esta característica es de las listas doblemente enlazada.
+1. Nuevamente se define la fase C como un camino y se le 
 
 ### - Lista Circular
 
