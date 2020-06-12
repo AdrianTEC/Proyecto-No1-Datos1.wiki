@@ -11,7 +11,7 @@
 ### - Lista Enlazada
 
 ***
-##¿Que es una lista enlazada?
+## ¿Que es una lista enlazada?
 Una lista enlazada (en nuestro código) es un conjunto de casillas conectadas entre si que tienen un puntero que marca cual es la casilla que sigue para permitirle que un indicador (puede ser un jugador) avance por ella.
 
 ## ¿Porqué la implementamos?
@@ -33,6 +33,14 @@ Para empezar, se crea una instancia de camino, dándole una matriz con las coord
 Una lista doblemente enlazada es lo mismo que una lista enlazada normal pero con la característica que los nodos también apuntan hacia el anterior y esto le permite al puntero (puede ser un jugador) avanzar en ambas direcciones de la lista.
 
 ## ¿Porque la implementamos?
+La fase C es un camino por el que se pueda ingresar por cualquier de los dos lados y se puede recorrer en cualquier dirección.
+
+## ¿Como la implementamos?
+1. Se le otorga una matriz de posiciones a la clase camino, pero esta vez se le indica con un Booleano que esta matriz son casillas dobles, haciendo que al entregar a la clase lista, esta sepa que no esta trabajando con casillas simples.
+2. Una vez que se le entrega a la clase lista el conjunto de nodos (casillas dobles) la misma empieza a trabajar en construir la lista doblemente enlazada, como se menciono anteriormente la clase lista sabe que debe trabajar en construir una lista doblemente enlazada dado que los datos que esta recibiendo son casillas dobles.
+3. Para crear la lista doblemente enlazada al inicio se añade el primer elemento y simplemente se le asigna la posición de primero y ultimo a dicho elemento añadido.
+4. Para el resto de los elementos se repite un proceso, antes de añadir este elemento a la lista primero se le aplica la propiedad de que su anterior elemento es el actual ultimo elemento de la lista, de esta forma su puntero hacia el anterior ya va a estar conectado a la lista y finalmente se le coloca como el siguiente valor del ultimo y se le convierte a este en el ultimo. Se repite este proceso hasta haber terminado de convertir la matriz de posiciones en una lista doblemente enlazada de casillas dobles.
+***
 
 ### - Lista Circular
 
@@ -44,7 +52,7 @@ El uso de la lista circular se hace cuando se crea el camino principal, tiene es
 
 ## ¿Que es una lista circular?
 
-Falta describir qué es una lista Circular
+Una lista circular es muy parecida a una lista enlazada, pero la diferencia es que el ultimo elemento de esta lista esta señalando al primer elemento, esto permite que se pueda recorrer sin detenerse. La única limitación es que se puede recorrer en una única dirección.
 
 ## ¿Como la implementamos?
 
@@ -62,3 +70,16 @@ La creación de la lista circular se lleva a cabo de la siguiente forma:
 ### Lista Circular Doblemente enlazada
 
 ***
+## ¿Que es una lista circular doblemente enlazada?
+Es lo mismo que una lista doblemente enlazada, al igual que una lista circular simple, esta se diferencia por estar señalando a el primer elemento con el ultimo elemento. Esta lista no tiene la misma limitación que una lista circular simple, esta lista circular se puede recorrer en cualquier dirección.
+
+## ¿Porque la implementamos?
+La fase D es un camino circular, esto quiere decir que se necesita que el ultimo elemento señale al primero, pero se necesita que este camino sea posible recorrerlo en cualquier dirección, así que además de crearla circular se tiene que hacer doblemente enlazada.
+
+## ¿Como la implementamos?
+A diferencia de las otras fases, esta fase se encuentra completamente separada del camino principal, la única manera de llegar a este camino es mediante un evento que teletransporta a el jugador a este camino.
+1. Se le da la matriz de posiciones a camino, nuevamente se le indica que las casillas son dobles.
+2. Cuando se le entregan los nodos a lista esta se da cuenta que son casillas dobles, además también se le indica que debe ser una lista circular, así que finalmente crea una lista circular doblemente enlazada.
+3. Así que se empieza añadiendo el primer elemento de la lista, siendo este el primer y ultimo elemento de la lista, además que al ser el ultimo este tiene que estar señalando al primero (ya que es circular) y también el primero tiene que tener de anterior al ultimo (ya que es circular doblemente enlazado), así que finalmente este primer elemento se señala a si mismo dos veces.
+4. El siguiente paso se repite hasta haber convertido la matriz de posiciones completa en una lista circular doblemente enlazada. Lo que se hace es convertir el nuevo elemento en el siguiente del ultimo elemento, posteriormente se hace que el siguiente del nuevo elemento sea el primer elemento de la lista y luego se hace que el anterior elemento del nuevo sea el antiguo ultimo (de esta forma el nuevo elemento ya estaría "ensartado" en la lista, se hace que el primer elemento marque como anterior el nuevo elemento y finalmente se le da el valor de ultimo a este nuevo elemento.
+5. Se agrega este camino al tablero.
