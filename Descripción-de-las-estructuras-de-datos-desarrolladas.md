@@ -8,7 +8,7 @@
 
 ***
 
-### - Lista Enlazada
+### Lista Enlazada
 
 ***
 ## ¿Que es una lista enlazada?
@@ -26,7 +26,7 @@ Para empezar, se crea una instancia de camino, dándole una matriz con las coord
 
 ***
 
-###Lista Doblemente Enlazada
+### Lista Doblemente Enlazada
 
 ***
 ## ¿Que es una lista doblemente enlazada?
