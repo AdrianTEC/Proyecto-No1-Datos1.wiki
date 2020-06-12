@@ -1,10 +1,5 @@
-A continuación se dará una explicación de cómo funciona el algoritmo del juego, secciones como los minijuegos, dados, y otros  no tienen un algoritmo lógico como tal, simplemente son implementaciones gráficas, con código sumamente sencillo, por lo cual se considera poco provechoso explicarlos. Se explicará las secciones fundamentales, en las cuales sí existe un algoritmo  para solucionar un problema en específico.
+A continuación se dará una explicación de cómo funciona el algoritmo del juego, secciones como los minijuegos, dados, y otros  no tienen un algoritmo lógico como tal, simplemente son implementaciones gráficas, con código sumamente sencillo, por lo cual se considera poco provechoso explicarlos. Se explicará las secciones fundamentales, en las cuales sí existe un algoritmo  para solucionar un problema en específico, se procederá por medio de secciones que corresponden a clases importantes, haciendo énfasis en los problemas que solucionan.
 ***
-
-
-Al iniciar el programa se ejecuta la clase Partida, le permite al usuario elegir la cantidad de jugadores y la cantidad de turnos que van a ser jugados, siempre y cuando sean menos de dos jugadores y tampoco menos de un turno. Cuando se eligió la cantidad de turnos y jugadores se procede a generar una ventana de tablero por medio de una instanciación de su clase y llamado del método start heredado de Aplication. (Javafx)
-
-A partir de aquí es donde empieza el juego, la clase tablero es la más extensa de todas, porque es un punto de conexión de la mayoría de las clases, a continuación se procederá a explicar su funcionamiento
 
 ***
 
@@ -97,12 +92,7 @@ Para poder decidir quien es el ganador de los minijuegos y hacerle saber de esto
 
 ***
 
-La clase jugador es la que tiene toda la informacion acerca de los jugadores (estadisticas, posicion). Aunque en tablero se encuentre la funcion que hace que el jugador se mueva la verdad es que lo unico que hace es pedirle a la clase jugador que mueva a los jugadores, debido a que aqui se aplica modularidad, la clase jugador realiza todo lo relacionado con los jugadores en base a lo que las otras clases le piden.
+La clase jugador es la que tiene toda la información acerca de los jugadores (estadisticas, posición). Aunque en tablero se encuentre el método que hace que el jugador se mueva. La verdad, lo único que hace es, hacer un casteo pesado se su casilla actual y su siguiente para pedirle a al jugador que se mueva, aquí se aplica modularidad, la clase jugador realiza todo lo relacionado con los jugadores en base a lo que las otras clases le piden.
 
-***
 
-### Baraja y Carta
 
-***
-
-Las clases baraja y carta funcionan juntas, la funcion de baraja es "crear cartas", en tablero cuando se toma una carta lo que se hace es que identifica el tipo de baraja (color) con la que estamos trabajando y en base a eso se crea una carta de la función carta y esta activa su evento (sumar moneda o restar moneda)
