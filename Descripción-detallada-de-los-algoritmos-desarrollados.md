@@ -71,7 +71,7 @@ Por ultimo, existe un botón que se encarga de que el jugador pueda tomar una ca
 
 ***
 
-###EventManager
+### EventManager
 
 ***
 
@@ -95,4 +95,12 @@ Finalmente la clase obtiene quien es el jugador con más puntos del minijuego y 
 
 ***
 
-La clase jugador es la que tiene 
+La clase jugador es la que tiene toda la informacion acerca de los jugadores (estadisticas, posicion). Aunque en tablero se encuentre la funcion que hace que el jugador se mueva la verdad es que lo unico que hace es pedirle a la clase jugador que mueva a los jugadores, debido a que aqui se aplica modularidad, la clase jugador realiza todo lo relacionado con los jugadores en base a lo que las otras clases le piden.
+
+***
+
+### Baraja y Carta
+
+***
+
+Las clases baraja y carta funcionan juntas, la funcion de baraja es "crear cartas", en tablero cuando se toma una carta lo que se hace es que identifica el tipo de baraja (color) con la que estamos trabajando y en base a eso se crea una carta de la función carta y esta activa su evento (sumar moneda o restar moneda)
