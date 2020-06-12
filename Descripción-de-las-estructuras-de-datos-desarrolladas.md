@@ -17,10 +17,6 @@ Una lista enlazada (en nuestro código) es un conjunto de casillas conectadas en
 ## ¿Porqué la implementamos?
 Se usa una lista enlazada para hacer la fase A, un camino de una sola dirección que es un desvío del camino original.
 
-## ¿Qué es una lista enlazada?
-
--Falta explicar qué es una lista enlazada
-
 ## ¿Cómo la implementamos?
 
 Para empezar, se crea una instancia de camino, dándole una matriz con las coordenadas de cada casilla y consecuente se crea una lista enlazada usando el método de camino (convertir la matriz en diferentes nodos y enviándolos a lista lineal para que los añada a la lista enlazada).
@@ -30,10 +26,13 @@ Para empezar, se crea una instancia de camino, dándole una matriz con las coord
 
 ***
 
-### - Lista Doblemente Enlazada
+###Lista Doblemente Enlazada
 
 ***
+## ¿Que es una lista doblemente enlazada?
+Una lista doblemente enlazada es lo mismo que una lista enlazada normal pero con la característica que los nodos también apuntan hacia el anterior y esto le permite al puntero (puede ser un jugador) avanzar en ambas direcciones de la lista.
 
+## ¿Porque la implementamos?
 
 ### - Lista Circular
 
