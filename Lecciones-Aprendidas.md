@@ -1,4 +1,11 @@
-Recomendaciones para futuros proyectos con respecto al trabajo realizado por el equipo de trabajo. Pueden ser aspectos técnicos o relacionados con habilidades de los integrantes. 
 
+***
+
+
+A continuación se explicará las lecciones aprendidas durante el desarrollo de este proyecto, se hablará sobre recomendaciones para futuros proyectos, en aspectos técnicos o en términos de habilidades.
+
+
+
+***
 
 
