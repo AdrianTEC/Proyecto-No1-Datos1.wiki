@@ -66,7 +66,33 @@ Tablero se encarga de crear sus propios caminos y de otorgarle a cada casilla su
 
 
 -->Otros
-Tablero posee otros métodos secundarios como generar estrella , mover estrella o lanzar dado
-Luego moverEstrella se encarga de simplemente mover la estrella ya existente a una casilla nueva una vez un jugador haya comprado la estrella y esta se le añada al inventario, 
+Tablero posee otros métodos secundarios como generar estrella , mover estrella o lanzar dado, generar estrella se encarga de que al pasar el primer turno (todos los jugadores jueguen una vez) aparezca una estrella en un punto aleatorio del tablero, luego moverEstrella se encarga de simplemente mover la estrella ya existente a una casilla nueva una vez un jugador haya comprado la estrella y esta se le añada al inventario, y lanzar dado funciona para generar dos números aleatorios que van a significar cuanto tiene que moverse el personaje por el tablero en su turno.
+Por ultimo, existe un botón que se encarga de que el jugador pueda tomar una carta para que el efecto, de la casilla en la que se encuentra, suceda y finalmente le pasa el turno al siguiente jugador.
 
- 
+***
+
+###EventManager
+
+***
+
+EventManager se puede ver como un trabajador, más como un "esclavo", esto se debe a que el se encarga de todo el trabajo que hay detrás de cada evento que va a ocurrir durante la partida.
+EventManager se va a encargar tanto de los eventos que ocurren al caer en una casilla dorada, como de los minijuegos que hay al final de cada ronda.
+
+***
+
+## ¿Como funciona esta clase?
+
+EventManager es una baraja, esta baraja contiene un listado de métodos que puede hacer, que hacen referencia a los distintos eventos que hacen las cartas doradas, este listado es tomado por un método de barajar para hacer que estos eventos sucedan de forma aleatoria, finalmente tenemos la magicfunction se llama así dado que actúa como magia y ayuda a ahorrar muchas lineas de código, esta función lo que hace es que toma al jugador y una de las cartas que tiene en la baraja de eventos y le aplica dicho evento al jugador.
+Como se menciono anteriormente EventManager también se encarga de los minijuegos y duelos. Los duelos se activan cuando dos jugadores caen en la misma casilla, los minijuegos suceden cuando todos los jugadores juegan un turno y la ronda se acaba.
+Aquí es donde entra lo importante de utilizar la característica del método start y la clase aplication, es mencionado nos permite que javafx trabaje por hilos cada ventana, es decir la clase tablero es la ventana tablero, por ende trabaja en su propio hilo, en cambio la clase del minijuego que se vaya a jugar se da en la ventana del minijuego seleccionado, por ende trabaja en su propio hilo, dejando la clase tablero en paz mientras se juegan los minijuegos (también aplica para los duelos).
+Los duelos se juegan entre dos jugadores y el ganador se mantiene en la casilla y el perdedor retrocede, el ganador simplemente se sabe directamente al acabar el duelo, ya que únicamente puede existir un ganador y un perdedor, pero los minijuegos no son así.
+Para poder decidir quien es el ganador de los minijuegos y hacerle saber de esto a la clase eventmanager se necesita el patrón de diseño observer, esto quiere decir que la clase eventManager va a observar al minijuego y al finalizar este le hace saber a eventManager quien es el ganador y cuales son los resultados. También cabe recalcar que la forma en que se juegan los minijuegos es de una manera muy diferente a un duelo, esto es dado que los jugadores juegan por turnos, es decir juega un jugador a la vez, para conseguir esto la clase esta constantemente preguntando si la ventana del juego continua abierta y si es así continua preguntando, pero en caso contrario crea una nueva ventana donde pone a jugar al siguiente jugador. Esta funcion tiene un contador de cuantos jugadores hay en la partida, así que sabe cuantas veces se tiene que repetir para que todos jueguen
+Finalmente la clase obtiene quien es el jugador con más puntos del minijuego y se lo hace saber quien es el ganador a eventmanager para así aplicar los efectos en la partida.
+
+***
+
+### Clase Jugador
+
+***
+
+La clase jugador es la que tiene 
