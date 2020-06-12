@@ -92,7 +92,9 @@ Para poder decidir quien es el ganador de los minijuegos y hacerle saber de esto
 
 ***
 
-La clase jugador es la que tiene toda la información acerca de los jugadores (estadisticas, posición). Aunque en tablero se encuentre el método que hace que el jugador se mueva. La verdad, lo único que hace es, hacer un casteo pesado se su casilla actual y su siguiente para pedirle a al jugador que se mueva, aquí se aplica modularidad, la clase jugador realiza todo lo relacionado con los jugadores en base a lo que las otras clases le piden.
+La clase jugador es la que tiene toda la información acerca de los jugadores (estadisticas, posición). Aunque en tablero se encuentre el método que hace que el jugador se mueva. La verdad, lo único que hace es, hacer un casteo pesado de su casilla actual y su siguiente para pedirle a al jugador que se mueva, aquí se aplica modularidad, la clase jugador realiza todo lo relacionado con los jugadores en base a lo que las otras clases le piden.
+
+Para el movimiento de los jugadores se tiene dos métodos moverA donde se ingresa un tipo de casilla, el jugador accede a la información posición que contiene y modifica la posición de su imagen.
 
 
 
