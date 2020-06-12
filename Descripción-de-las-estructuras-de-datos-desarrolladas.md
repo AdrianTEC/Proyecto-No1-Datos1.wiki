@@ -11,6 +11,8 @@
 ### - Lista Enlazada
 
 ***
+##¿Que es una lista enlazada?
+Una lista enlazada (en nuestro código) es un conjunto de casillas conectadas entre si que tienen un puntero que marca cual es la casilla que sigue para permitirle que un indicador (puede ser un jugador) avance por ella.
 
 ## ¿Porqué la implementamos?
 Se usa una lista enlazada para hacer la fase A, un camino de una sola dirección que es un desvío del camino original.
