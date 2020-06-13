@@ -97,6 +97,21 @@ Generación de eventos y minijuegos
 
 Cuando se invoca el método takeAcard de Event Manager, se remueve y se lee el último valor de la pila, a su vez se le asigna este valor a una nueva carta (recordemos que Event Manager es una baraja), a su vez, con el valor obtenido se llama a "magicFunction" la cual es una función que utiliza  "Reflection" lo que le permite llamar a un método cualquiera por su String, lo implementamos de esta manera para evitar tener que generar cada uno de los casos posibles por medio de "if" (32-40) lineas de código aproximadamente.
 
+La mayoría de eventos como robar monedas, o teletransporte se reducen a acceder a algún componente del jugador y modificarlo     }
+
+public void ganar2Estrellas(Jugador px11)//
+    {
+        px11.setEstrellas(px11.getEstrellas()+2);
+    }
+
+Pero para generar los juegos es distinto, y también lo es entre juegos y duelos
+el algoritmo de generación de juegos consiste en recibir un jugador y un numero que le va a indicar al programa cual de los minijuegos disponibles escoger, posteriormente se crea una instancia del minijuego, una instancia de Stage(ventana) y se llama al método start del minijuego y se le inserta esa ventana, posteriormente esta se abre y como el algoritmo de la mayoría de videojuegos es mover una imagen, recibir un texto y compararlo, apretar botones ... no se considerarán como algoritmos importantes debido a su simpleza. 
+
+Los minijuegos se diferencian de los duelos esencialmente en que los minijuegos para saber cuando terminan utilizan el patrón observer  y se abren la cantidad de jugadores que hay, entonces se ocupa registrar una puntuación, para realizar esto en tablero implementamos un algoritmo de recursividad "asistida" (un método que se llama a sí mismo después de cierto tiempo en vez de cada iteración) este método tiene un puntero que corresponde a la cantidad de jugadores
+
+
+
+
 Para poder decidir quien es el ganador de los minijuegos y hacerle saber de esto a la clase eventmanager se necesita el patrón de diseño observer, esto quiere decir que la clase eventManager va a observar al minijuego y al finalizar este le hace saber a eventManager quien es el ganador y cuales son los resultados. También cabe recalcar que la forma en que se juegan los minijuegos es de una manera muy diferente a un duelo, esto es dado que los jugadores juegan por turnos, es decir un único jugador a la vez, para conseguir esto la clase Tablero está constantemente preguntando si la ventana del juego continua abierta y si todavía quedan jugadores esperando, si es así continua preguntando de manera recursiva. 
 
 
