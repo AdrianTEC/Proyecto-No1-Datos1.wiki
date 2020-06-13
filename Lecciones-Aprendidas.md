@@ -14,7 +14,7 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 7. Aprendimos sobre cómo realizar instanciación y el manejo de sus atributos.
 8. Aprendimos a coordinarnos como equipo para la división de tareas y llevar el desarrollo del programa según un cronograma especulado.
 9. Aprendimos a organizar nuestro proyecto por medio del proceso planteado en "its all about how you slice"
-10. Aprendimos a utilizar la herramienta del IDE de intellij.
+10. Aprendimos a utilizar la herramienta del IDEa de intellij.
 11. Aprendimos sobre código limpio y formatos de escritura de código.
 12. Aprendimos sobre sintaxis de JavaFX.
 13. Aprendimos sobre el método de reflexión de java.
@@ -26,6 +26,23 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 18. Aprendimos a utilizar la wiki de github!
 19. Aprendimos la importancia de un diagrama de clases para tener un plan para la solución del problema.
 20. Aprendimos en conjunto maneras más optimas de implementar el código.
+21. Aprendimos a conectar la herramienta de git al IDEA de IntelliJ.
+22. Aprendimos a hacer commits, subir el código con push y deacargarlo mediante pull desde el IDEA de IntelliJ.
+23. Aprendimos a combinar código mediante merge en la herramienta de git.
+24. Aprendimos a hacer historias de usuario en Jira
+25. Aprendimos a dividir las historias de usuario en tareas en Jira.
+26. Aprendimos a dividir todo el trabajo en secciones o iteraciones para poder completarlo por partes en Jira.
+27. Aprendimos a solucionar problemas con el hilo de trabajo utilizando Platform.runLater().
+28. Aprendimos a utilizar diagramas de diseño en el código cuando se necesitaba.
+29. Aprendimos a implementar el uso del mouse para poder uitilizarlo en cualquier parte del proyecto.
+30. Aprendimos a implementar el uso de teclas de teclado para usarlas como control en ciertos minijuegos.
+31. Aprendimos a usar matrices en java para poder implementar las listas.
+32. Aprendimos a documentar los métodos y utilizar javadoc para eso.
+33. Aprendimos la diferencia entre heredar clases e interfaces.
+34. Aprendimos a crear bugs en Jira cuando habían problemas sin solucionar.
+35. Aprendimos a 
+
+
 
 ***
 Recomendaciones a futuro
