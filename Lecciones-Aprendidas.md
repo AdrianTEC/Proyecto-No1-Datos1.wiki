@@ -23,7 +23,7 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 15. Aprendimos sobre desarrollo gráfico en pixel art por medio de la herramienta piskel.
 16. Aprendimos a coordinar un proyecto de manera virtual.
 17. Aprendimos a modificar las estructuras de datos mencionadas anteriormente.
-18. Aprendimos a utilizar la wiki de github!
+18. Aprendimos a utilizar la wiki de github.
 19. Aprendimos la importancia de un diagrama de clases para tener un plan para la solución del problema.
 20. Aprendimos en conjunto maneras más optimas de implementar el código.
 21. Aprendimos a conectar la herramienta de git al IDEA de IntelliJ.
@@ -40,7 +40,7 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 32. Aprendimos a documentar los métodos y utilizar javadoc para eso.
 33. Aprendimos la diferencia entre heredar clases e interfaces.
 34. Aprendimos a crear bugs en Jira cuando habían problemas sin solucionar.
-35. Aprendimos a 
+35. Aprendimos a utilizar la herramienta de IntelliJ que nos permite saber cual código no está siendo utilizado.
 
 
 
@@ -49,7 +49,7 @@ Recomendaciones a futuro
 ***
 
 1. Se recomienda actualizar al día el diagrama de clases, para tener al tanto la situación del proyecto.
-2. Se recomienda organizar mejor el tiempo, para evitar atrasos serios por semana de examenes.
+2. Se recomienda organizar mejor el tiempo, para evitar atrasos serios por semana de exámenes.
 3. Se recomienda actualizar el proyecto siempre que se realice un commit para evitar manejar con una versión obsoleta e incompatible con el código actual.
 4. En caso que el código que se esté implementando se vuelva muy difícil de comprender o de implementar muy seguramente sea por una mala implementación, entonces se recomienda buscar ayuda entre compañeros en el momento que surja la duda.
 5. En caso de terminar la tarea asignada se recomienda notificar inmediatamente para que todos actualicen su código.
@@ -59,12 +59,12 @@ Recomendaciones a futuro
 9. Si se quiere tener una convivencia harmoniosa, tratar que el desarrollo del proyecto sea un espacio agradable, donde todos opinen, y se sepa la situación actual de cada uno en términos de habilidad, de conocimiento respecto al código a implementar o otros.
 10. Se recomienda seguir con una hora y días fijos para hacer reuniones entre los compañeros para así saber como proseguir.
 11.Se recomienda estructurar muy bien esas reuniones de manera que estas no consuman mucho tiempo.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
+12.Se recomienda tener claro cual estilo de manejo de proyectos se va a utilizar Jira, ya que puede ser confuso utilizarlo al inicio y puede afectar a la entrega del mismo al final.
+13. Se recomienda no ocultar nada respecto a cosas que se hagan en el código a los compañeros y hacer saber sobre todo lo que se hace para que todos tengan una comprensión de lo que se está haciendo y cómo funciona el proyecto en su totalidad.
+14. Se recomienda que si hay dudas sobre el proyecto ya que algún aspecto no está claro notificar al profesor o al encargado para hacerle saber sobre la duda y que este la pueda aclarar.
+15. Se recomienda que si el profesor resolvió una duda previa sobre aspectos o detalles del proyecto, compartirlo con los demás grupos y compañeros, si es algo que pueda concernir, para ayudarlos a salir de la duda si en algún momento se les presenta.
+16. Se recomienda estar seguros de saber como funciona github y como implementar git en el IDEA a utilizar, ya que si no se está claro puede causar muchos problemas.
+17. Se recomienda utilizar diferentes branches en git para las diferentes versiones del código de cada integrante, ya que así no estarán modificando el código de los demás y cuando todo esté listo a agrega a master.
+18. Se recomienda decidir desde el principio, si es necesario, una herramienta para interfaz a utilizar, así para que los que no sepan usarla puedan buscar información de como implementarlo en el código.
+19. Se recomienda ponerse de acuerdo a la hora de utilizar un IDEA, ya que las herramientas y las formas de utilizar ciertas cosas pueden cambiar, por lo que es mejor que todos utilicen el mismo para evitar cualquier problema.
+20. Se recomienda 
