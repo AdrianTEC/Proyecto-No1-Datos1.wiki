@@ -107,12 +107,12 @@ public void ganar2Estrellas(Jugador px11)//
 Pero para generar los juegos es distinto, y también lo es entre juegos y duelos
 el algoritmo de generación de juegos consiste en recibir un jugador y un numero que le va a indicar al programa cual de los minijuegos disponibles escoger, posteriormente se crea una instancia del minijuego, una instancia de Stage(ventana) y se llama al método start del minijuego y se le inserta esa ventana, posteriormente esta se abre y como el algoritmo de la mayoría de videojuegos es mover una imagen, recibir un texto y compararlo, apretar botones ... no se considerarán como algoritmos importantes debido a su simpleza. 
 
-Los minijuegos se diferencian de los duelos esencialmente en que los minijuegos para saber cuando terminan utilizan el patrón observer  y se abren la cantidad de jugadores que hay, entonces se ocupa registrar una puntuación, para realizar esto en tablero implementamos un algoritmo de recursividad "asistida" (un método que se llama a sí mismo después de cierto tiempo en vez de cada iteración) este método tiene un puntero que corresponde a la cantidad de jugadores
+Los minijuegos se diferencian de los duelos esencialmente en que los minijuegos para saber cuando terminan utilizan el patrón observer  y se abren la cantidad de jugadores que hay, entonces se ocupa registrar una puntuación, para realizar esto en tablero implementamos un algoritmo de recursividad "asistida" (un método que se llama a sí mismo después de cierto tiempo en vez de cada iteración) este método tiene un puntero que corresponde a la cantidad de jugadores y por cada uno va a abrir un minijuego, al hacer esto eventManager levanta un booleano que indica que hay un juego abierto y que se tiene que esperar a que termine su turno, una vez que el juego se cierra , se le notifica  a eventManager que ya se cerró el juego, por lo que si quedan jugadores esperando les asigna su turno. Cada vez que se termina un juego se le dice a eventManager qué jugador jugó y cuanto fue su puntaje, esto para que cuando ya se cerrara el último juego y no hayan más jugadores esperando él diga quién fue el que obtuvo mayor puntuación.
+
+Los duelos son mucho más sencillos, simplemente crean una instancia del duelo y le insertan los jugadores que competirán, se abre una ventana, se decide quien gana y quien pierde ahí mismo, y se le premia al jugador.
 
 
 
-
-Para poder decidir quien es el ganador de los minijuegos y hacerle saber de esto a la clase eventmanager se necesita el patrón de diseño observer, esto quiere decir que la clase eventManager va a observar al minijuego y al finalizar este le hace saber a eventManager quien es el ganador y cuales son los resultados. También cabe recalcar que la forma en que se juegan los minijuegos es de una manera muy diferente a un duelo, esto es dado que los jugadores juegan por turnos, es decir un único jugador a la vez, para conseguir esto la clase Tablero está constantemente preguntando si la ventana del juego continua abierta y si todavía quedan jugadores esperando, si es así continua preguntando de manera recursiva. 
 
 
 
