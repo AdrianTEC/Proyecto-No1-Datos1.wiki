@@ -6,4 +6,4 @@ Un problema que tuvimos y que se no podemos solucionar fue a la hora de ejecutar
 
 
 ***
-Una observación es que debido a la estructura del proyecto se pueden ejecutar los minijuegos independientemente pero es obvio que al ejecutarse de la nada este no va a tener un eventManager asignado para transferirle la información , pero esto no afecta significativamente.
+Una observación es que debido a la estructura del proyecto se pueden ejecutar los minijuegos independientemente pero es obvio que al ejecutarse de la nada este no va a tener un eventManager asignado para transferirle la información , pero esto no afecta ,porque es un entorno de prueba.
