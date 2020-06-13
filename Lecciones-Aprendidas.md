@@ -41,6 +41,11 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 33. Aprendimos la diferencia entre heredar clases e interfaces.
 34. Aprendimos a crear bugs en Jira cuando habían problemas sin solucionar.
 35. Aprendimos a utilizar la herramienta de IntelliJ que nos permite saber cual código no está siendo utilizado.
+36. Aprendimos a ponernos de acuerdo explicando nuestros puntos de vista a la hora de elegir ciertos aspectos, como el IDEA, herramienta para interfaz, etc.
+37. Aprendimos a entender gran cantidad de código y programas, sus relaciones y cómo funcionan para saber como funciona todo el código en general, aunque no hagamos escrito parte de él.
+38. Aprendimos a agregar imágenes en el repositorio para poder usar en la interfaz.
+39. Aprendimos a agregar sonidos a objetos para que suenen durante el juego.
+40. Aprendimos a hacer toda la documentación externa necesaria, tanto la estructura como el formato para realizarla.
 
 
 
@@ -67,4 +72,4 @@ Recomendaciones a futuro
 17. Se recomienda utilizar diferentes branches en git para las diferentes versiones del código de cada integrante, ya que así no estarán modificando el código de los demás y cuando todo esté listo a agrega a master.
 18. Se recomienda decidir desde el principio, si es necesario, una herramienta para interfaz a utilizar, así para que los que no sepan usarla puedan buscar información de como implementarlo en el código.
 19. Se recomienda ponerse de acuerdo a la hora de utilizar un IDEA, ya que las herramientas y las formas de utilizar ciertas cosas pueden cambiar, por lo que es mejor que todos utilicen el mismo para evitar cualquier problema.
-20. Se recomienda 
+20. Se recomienda preguntar a la hora de cambiar código de otro compañero, ya que este pudo haber estado pensando en utilizarlo en otras cosas y no sería lo mejor que alguien se lo cambiara. Preguntar para evitar conflictos.
