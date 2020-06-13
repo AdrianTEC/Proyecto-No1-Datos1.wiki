@@ -4,7 +4,6 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 
 ***
 
-
 1. Aprendimos cómo implementar los 4 pilares de la programación orientada a objetos.
 2. Aprendimos sobre como aplicar estructuras datos tales como listas y pilas.
 3. Aprendimos sobre cómo hacer un diagrama de clases.
@@ -46,8 +45,6 @@ A continuación se explicará las lecciones aprendidas durante el desarrollo de 
 38. Aprendimos a agregar imágenes en el repositorio para poder usar en la interfaz.
 39. Aprendimos a agregar sonidos a objetos para que suenen durante el juego.
 40. Aprendimos a hacer toda la documentación externa necesaria, tanto la estructura como el formato para realizarla.
-
-
 
 ***
 Recomendaciones a futuro
