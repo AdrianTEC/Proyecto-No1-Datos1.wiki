@@ -5,14 +5,7 @@
 3. Las casillas dobles hacen referencia a los nodos que tienen dos punteros (puntero hacia la siguiente, puntero hacia la anterior), al indicarle al código que la matriz de posiciones otorgada es doble se inicia la creación de una lista doblemente enlazada.
 4. Esta misma analogía se aplica si se van a crear listas circulares o listas circulares doblemente enlazadas.
 
-### Pila
-Es como una lista, pero solamente se puede trabajar con el ultimo elemento añadido.
-Tiene tres metodos
-1. Push: Añade un elemento a la lista simplemente marcando el siguiente elemento como ultimo y luego convierte el nuevo elemento en ultimo.
-2. Pop: Revisa el ultimo elemento y le asigna un siguiente nulo, eliminando de la lista este valor
-3. Peek: Mira quien es el ultimo elemento.
 
-***
 
 ### Lista Enlazada
 
